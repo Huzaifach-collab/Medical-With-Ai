@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "54120621046",
+    "project_id": "newfyp-76277",
+    "storage_bucket": "newfyp-76277.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:54120621046:android:d0d2b1a6fd9c14fcb19dd7",
+        "android_client_info": {
+          "package_name": "com.example.dr_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYMzm34ujY9dFRQcEyGEdvHswYHrcwquU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

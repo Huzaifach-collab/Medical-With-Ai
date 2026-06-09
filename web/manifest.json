@@ -1,0 +1,11 @@
+{
+  "name": "Dr AI",
+  "short_name": "Dr AI",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "Dr AI Flutter web application",
+  "orientation": "portrait-primary",
+  "icons": []
+}
